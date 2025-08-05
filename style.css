@@ -1,0 +1,112 @@
+/* Body with centered layout and gradient background */
+body {
+    margin: 0;
+    display: flex;
+    height: 100vh;
+    place-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+    font-family: Arial, sans-serif;
+}
+
+/* Calculator container with thick border and shadow */
+.calculator {
+    border-radius: 18px;
+    border: 5px solid #283e51;
+    box-shadow: 0 6px 24px rgba(40, 62, 81, 0.25);
+    width: 90%;
+    max-width: 340px;
+    background: #fff;
+    padding: 24px 24px 36px 24px;
+}
+
+/* Display styling for input and result */
+.display {
+    width: 100%;
+    height: 55px;
+    font-size: 1.6em;
+    margin-bottom: 24px;
+    padding: 12px;
+    box-sizing: border-box;
+    text-align: right;
+    border: 4px solid #283e51;
+    border-radius: 8px;
+    background: #f4f8fb;
+    color: #283e51;
+    font-weight: bold;
+}
+
+/* Grid layout for calculator buttons */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 14px;
+}
+
+/* Basic common styles for buttons */
+.btn {
+    font-size: 1.25em;
+    padding: 18px 0;
+    border: 3px solid #66a6ff;
+    background: #f0f8ff;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.18s, border-color 0.18s, color 0.18s;
+    color: #283e51;
+    font-weight: 500;
+    box-shadow: 0 2px 6px rgba(102, 166, 255, 0.08);
+}
+
+/* Button active state */
+.btn:active {
+    background: #bbdefb;
+    border-color: #1976d2;
+}
+
+/* Operator buttons style */
+.operator {
+    background: #66a6ff;
+    color: #fff;
+    border-color: #283e51;
+}
+
+.operator:active {
+    background: #1976d2;
+}
+
+/* Equals button styling, spans whole row */
+#equals {
+    grid-column: span 4;
+    background: #283e51;
+    color: #fff;
+    font-size: 1.38em;
+    border-color: #66a6ff;
+}
+
+#equals:active {
+    background: #1b263b;
+}
+
+/* Clear button styling */
+#clear {
+    background: #ff467e;
+    color: #fff;
+    border-color: #b71c3a;
+}
+
+#clear:active {
+    background: #b71c3a;
+}
+
+/* Responsive adjustment for small screens */
+@media (max-width: 400px) {
+    .btn {
+        font-size: 1em;
+        padding: 14px 0;
+    }
+    .display {
+        font-size: 1.2em;
+        height: 45px;
+        padding: 8px;
+    }
+}
